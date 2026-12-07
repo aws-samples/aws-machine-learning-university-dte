@@ -8,55 +8,55 @@ There are five lectures, one final project and five assignments for this class.
 
 Lecture 1
 
-| title | studio lab |
-| :---: | ---: |
-| Decision Trees | - |
-| Impurity Functions | - |
-| CART Algorithm | - |
-| Regularization |  |
+| title |
+| :---: |
+| Decision Trees |
+| Impurity Functions |
+| CART Algorithm |
+| Regularization |
 
 Lecture 2
 
-| title | studio lab |
-| :---: | ---: |
-| Bias-variance trade-off | - |
-| Error Decomposition | - |
-| Extra Trees Algorithm |  |
-| Bias-variance and Randomized Ensembles | - |
+| title |
+| :---: |
+| Bias-variance trade-off |
+| Error Decomposition |
+| Extra Trees Algorithm |
+| Bias-variance and Randomized Ensembles |
 
 
 Lecture 3
 
-| title | studio lab |
-| :---: | ---: |
-| Boostrapping |  |
-| Bagging | Bagging <br> tree correlation |
-| Random Forests |  |
+| title |
+| :---: |
+| Boostrapping |
+| Bagging |
+| Random Forests |
 
 
 Lecture 4
 
-| title | studio lab |
-| :---: | ---: |
-| Random Forest Proximities | - |
-| Some use cases for Proximities | - |
-| Feature Importance in Trees |  |
-| Feature Importance in Random Forests |  |
+| title |
+| :---: |
+| Random Forest Proximities |
+| Some use cases for Proximities |
+| Feature Importance in Trees |
+| Feature Importance in Random Forests |
 
 
 Lecture 5
 
-| title | studio lab |
-| :---: | ---: |
-| Boosting |  |
-| Gradient Boosting | - |
-| XGBoost, LightGBM and CatBoost | CatBoost <br> LightGBM |
+| title |
+| :---: |
+| Boosting |
+| Gradient Boosting |
+| XGBoost, LightGBM and CatBoost |
 
 Final Project
 
-| title | studio lab |
-| :---: | ---: |
-| Final Project |  |
+| title |
+| :---: |
+| Final Project |
 
 
 __Final Project:__ Practice working with a "real-world" computer vision dataset for the final project. Final project dataset is in the [data/final_project folder](https://github.com/aws-samples/aws-machine-learning-university-dte/tree/main/data/final_project). For more details on the final project, check out [this notebook](https://github.com/aws-samples/aws-machine-learning-university-dte/blob/main/notebooks/final_project/DTE-FINAL-PROJECT.ipynb).
